@@ -1,4 +1,4 @@
-akaChain list out some main characteristics that make Hyperledger Fabric best fit for [Hyperledger Fabric for the future of enterprise blockchain platforms ](https://blog.akachain.io/hyperledger-fabric-for-the-future-of-enterprise-blockchain-platforms/).
+akaChain list out some main characteristics that make Hyperledger Fabric best fit for [enterprise blockchain platforms](https://blog.akachain.io/hyperledger-fabric-for-the-future-of-enterprise-blockchain-platforms/).
 
 Many economists call blockchain “the next general-purpose technology” by its incredible potential value in almost every field. “85% of survey respondents said that their suppliers, customers, and competitors are discussing/working on blockchain solutions to current challenges in the value chain” (Deloitte’s global blockchain survey 2020). 
 
